@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaflet Map</title>
+</head>
+<body>
+    <div id="map"></div>
+    @if (isDragging()) {
+        <div class="pin">📍</div>
+    }
+    <div id="CoordinateResult" class="detail">
+        <h1>Map Center Coordinate</h1>
+        <p><b>Latitude&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:</b> &nbsp;&nbsp; {{ lat() | number: '1.6-6' }}</p>
+        <p><b>Longitude&nbsp;&nbsp;&nbsp;&nbsp;:</b> &nbsp;&nbsp; {{ lng() | number: '1.6-6' }}</p> <br>
+        <button type="button" (click)="SubmitCoordinate()">Add to Firestore</button>
+    </div>
+    <h1 id="text">Leaflet Map (Angular + TypeScript + Firebase)</h1>
+    <p>Part 2 - Firebase Hosting & Firestore Integration</p>
+</body>
+</html>

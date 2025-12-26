@@ -1,0 +1,29 @@
+#map {
+  width: 100%;
+  height: 800px;
+}
+
+#CoordinateResult {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    z-index: 1000; /* must be higher than map */
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.detail {
+    font-size: medium;
+}
+
+.pin {
+    position: absolute;
+    top: 44%;
+    left: 50%;
+    transform: translate(-50%, -100%);
+    font-size: 32px;
+    pointer-events: none;
+    z-index: 1000;
+}
